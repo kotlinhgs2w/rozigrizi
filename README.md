@@ -74,3 +74,5 @@ curl -X POST "https://api.telegram.org/bot<TOKEN>/setWebhook" \
 - Токен хранится только в Cloudflare Worker Secrets.
 - Webhook проверяет X-Telegram-Bot-Api-Secret-Token.
 - Не добавляй токены и секреты в GitHub, исходный код или скриншоты.
+
+First Cloudflare deployment trigger.
